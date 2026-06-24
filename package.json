@@ -1,0 +1,12 @@
+{
+  "name": "beedesk-operational-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "preview": "node scripts/dev-server.mjs",
+    "build": "node scripts/verify.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

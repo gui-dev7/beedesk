@@ -1,0 +1,9 @@
+.agents
+.codex
+.git
+.superpowers
+docs
+node_modules
+dist
+*.local
+*.log
